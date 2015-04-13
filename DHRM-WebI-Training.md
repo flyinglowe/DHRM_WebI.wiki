@@ -40,12 +40,7 @@ Universes are not static. They should adjust and grow with business needs. If yo
 Your first step is to find the website. Save this in your favorites: https://reports.dhrm.utah.gov/BOE/BI
 Your logon screen should look like this:
 
-![](http://drive.google.com/open?id=0BzGLQBDd9yRfaGp3ME5RWjlFaEE&authuser=0)
-#/media/File:login.png
-![](https://drive.google.com/open?id=0BwqveuHlueLpUDdiTzZjT1Z6UEk&authuser=0)
-![](https://drive.google.com/file/d/0BwqveuHlueLpR0UycWVpbVM2UU0/view?usp=sharing)
-https://drive.google.com/open?id=0BzGLQBDd9yRfQ1ozRVFDLVVTLU0&authuser=0
-![](https://drive.google.com/file/d/0BzGLQBDd9yRfQ1ozRVFDLVVTLU0/view?usp=sharing)
+![](https://drive.google.com/file/d/0BzGLQBDd9yRfaGp3ME5RWjlFaEE/view?usp=sharing)
 
 •	Your User Name and Password are the same you use to log on to your computer. 
 •	Be sure to set Authentication to Windows AD if it isn’t already.

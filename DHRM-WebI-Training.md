@@ -43,6 +43,8 @@ Your logon screen should look like this:
 #/media/File:login.png
 ![](https://drive.google.com/open?id=0BwqveuHlueLpUDdiTzZjT1Z6UEk&authuser=0)
 ![](https://drive.google.com/file/d/0BwqveuHlueLpR0UycWVpbVM2UU0/view?usp=sharing)
+https://drive.google.com/open?id=0BzGLQBDd9yRfQ1ozRVFDLVVTLU0&authuser=0
+
 •	Your User Name and Password are the same you use to log on to your computer. 
 •	Be sure to set Authentication to Windows AD if it isn’t already.
 

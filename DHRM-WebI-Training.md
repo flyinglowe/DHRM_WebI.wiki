@@ -40,7 +40,7 @@ Universes are not static. They should adjust and grow with business needs. If yo
 Your first step is to find the website. Save this in your favorites: https://reports.dhrm.utah.gov/BOE/BI
 Your logon screen should look like this:
 
-![](https://drive.google.com/open?id=0BzGLQBDd9yRfaGp3ME5RWjlFaEE&authuser=0)
+![](http://drive.google.com/open?id=0BzGLQBDd9yRfaGp3ME5RWjlFaEE&authuser=0)
 #/media/File:login.png
 ![](https://drive.google.com/open?id=0BwqveuHlueLpUDdiTzZjT1Z6UEk&authuser=0)
 ![](https://drive.google.com/file/d/0BwqveuHlueLpR0UycWVpbVM2UU0/view?usp=sharing)

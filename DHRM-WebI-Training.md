@@ -41,7 +41,8 @@ Your first step is to find the website. Save this in your favorites: https://rep
 Your logon screen should look like this:
 
 #/media/File:login.png
-https://drive.google.com/open?id=0BwqveuHlueLpUDdiTzZjT1Z6UEk&authuser=0
+![](https://drive.google.com/open?id=0BwqveuHlueLpUDdiTzZjT1Z6UEk&authuser=0)
+
 •	Your User Name and Password are the same you use to log on to your computer. 
 •	Be sure to set Authentication to Windows AD if it isn’t already.
 
